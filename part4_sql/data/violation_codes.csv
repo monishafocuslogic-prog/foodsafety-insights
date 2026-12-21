@@ -1,0 +1,27 @@
+violation_code,description,category,is_critical,points
+T01,Cold food held above safe temperature,Temperature control,1,6
+T02,Hot food held below safe temperature,Temperature control,1,6
+T03,Food not cooled or reheated properly,Temperature control,1,7
+T04,Thermometer missing or not calibrated,Temperature control,0,2
+P01,Evidence of mice,Pests,1,7
+P02,Evidence of cockroaches or flies,Pests,1,7
+P03,Pest entry points not sealed,Pests,0,3
+H01,Hand-wash station lacks soap or towels,Personal hygiene,1,5
+H02,Workers not washing hands when required,Personal hygiene,1,5
+H03,Hair restraint or clean outer garments lacking,Personal hygiene,0,2
+H04,Food handler certificate not available,Documentation,0,2
+C01,Raw and ready-to-eat food stored together,Cross-contamination,1,6
+C02,Food-contact surface not sanitised,Cross-contamination,1,5
+C03,Cutting boards or utensils not clean,Cross-contamination,0,2
+F01,Food from unapproved source or unlabelled,Food source and labelling,1,7
+F02,Food not protected from contamination,Food source and labelling,1,5
+F03,Allergen information missing,Food source and labelling,0,2
+F04,Date marking absent on prepared food,Food source and labelling,0,2
+M01,"Floors, walls or ceilings dirty or damaged",Facility and maintenance,0,2
+M02,Plumbing leak or sewage backup,Facility and maintenance,1,6
+M03,Ventilation or lighting inadequate,Facility and maintenance,0,2
+M04,Garbage not properly stored,Facility and maintenance,0,3
+M05,Equipment not maintained,Facility and maintenance,0,2
+D01,Permit or grade card not posted,Documentation,0,2
+D02,Food safety (HACCP) plan missing,Documentation,0,3
+D03,Chemicals stored unsafely,Chemicals,1,5
