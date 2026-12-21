@@ -1,0 +1,433 @@
+{
+  "score_stats": {
+    "valid_scored_inspections": 31901,
+    "mean": 17.85,
+    "std_ddof1": 210.93,
+    "min": -68.0,
+    "max": 9999.0,
+    "percentiles": {
+      "p10": 0.0,
+      "p25": 4.0,
+      "p50": 9.0,
+      "p75": 18.0,
+      "p90": 29.0,
+      "p95": 38.0,
+      "p99": 61.0
+    },
+    "high_risk_outliers_z_ge_2": {
+      "count": 30,
+      "pct": 0.09
+    }
+  },
+  "borough_summary": [
+    {
+      "borough": "Westbrook ",
+      "inspections": 290,
+      "unique_establishments": 71,
+      "avg_score": 48.14736842105263,
+      "median_score": 9.0,
+      "total_violations": 906,
+      "critical_violations": 433
+    },
+    {
+      "borough": "Northfield ",
+      "inspections": 363,
+      "unique_establishments": 87,
+      "avg_score": 40.478873239436616,
+      "median_score": 10.0,
+      "total_violations": 1141,
+      "critical_violations": 539
+    },
+    {
+      "borough": "SOUTHGATE",
+      "inspections": 430,
+      "unique_establishments": 100,
+      "avg_score": 39.888888888888886,
+      "median_score": 10.0,
+      "total_violations": 1492,
+      "critical_violations": 694
+    },
+    {
+      "borough": "Old Qtr",
+      "inspections": 396,
+      "unique_establishments": 96,
+      "avg_score": 36.89405684754522,
+      "median_score": 7.0,
+      "total_violations": 1133,
+      "critical_violations": 537
+    },
+    {
+      "borough": "Southgate",
+      "inspections": 4814,
+      "unique_establishments": 1097,
+      "avg_score": 24.21490394764619,
+      "median_score": 9.0,
+      "total_violations": 15610,
+      "critical_violations": 7299
+    },
+    {
+      "borough": "westbrook",
+      "inspections": 256,
+      "unique_establishments": 59,
+      "avg_score": 18.858823529411765,
+      "median_score": 9.0,
+      "total_violations": 840,
+      "critical_violations": 398
+    },
+    {
+      "borough": "Old Quarter",
+      "inspections": 3749,
+      "unique_establishments": 904,
+      "avg_score": 17.641095147736515,
+      "median_score": 9.0,
+      "total_violations": 11590,
+      "critical_violations": 5434
+    },
+    {
+      "borough": "Harbor Heights",
+      "inspections": 5331,
+      "unique_establishments": 1245,
+      "avg_score": 16.085894254628744,
+      "median_score": 10.0,
+      "total_violations": 17303,
+      "critical_violations": 8118
+    },
+    {
+      "borough": "Westbrook",
+      "inspections": 3481,
+      "unique_establishments": 827,
+      "avg_score": 15.86476245992422,
+      "median_score": 9.0,
+      "total_violations": 11003,
+      "critical_violations": 5155
+    },
+    {
+      "borough": "Northfield",
+      "inspections": 5067,
+      "unique_establishments": 1160,
+      "avg_score": 15.829248694254721,
+      "median_score": 9.0,
+      "total_violations": 16358,
+      "critical_violations": 7665
+    },
+    {
+      "borough": "NORTHFIELD",
+      "inspections": 434,
+      "unique_establishments": 97,
+      "avg_score": 15.158878504672897,
+      "median_score": 9.0,
+      "total_violations": 1388,
+      "critical_violations": 658
+    },
+    {
+      "borough": "North Field",
+      "inspections": 418,
+      "unique_establishments": 101,
+      "avg_score": 14.740291262135923,
+      "median_score": 9.0,
+      "total_violations": 1329,
+      "critical_violations": 670
+    },
+    {
+      "borough": "Harbor  Heights",
+      "inspections": 408,
+      "unique_establishments": 93,
+      "avg_score": 14.468513853904282,
+      "median_score": 9.0,
+      "total_violations": 1426,
+      "critical_violations": 653
+    },
+    {
+      "borough": "HARBOR HEIGHTS",
+      "inspections": 338,
+      "unique_establishments": 80,
+      "avg_score": 14.418674698795181,
+      "median_score": 11.0,
+      "total_violations": 1137,
+      "critical_violations": 566
+    },
+    {
+      "borough": "WESTBROOK",
+      "inspections": 312,
+      "unique_establishments": 73,
+      "avg_score": 14.0,
+      "median_score": 9.0,
+      "total_violations": 1026,
+      "critical_violations": 486
+    },
+    {
+      "borough": "West Brook",
+      "inspections": 272,
+      "unique_establishments": 67,
+      "avg_score": 13.962825278810408,
+      "median_score": 9.0,
+      "total_violations": 876,
+      "critical_violations": 413
+    },
+    {
+      "borough": "southgate",
+      "inspections": 380,
+      "unique_establishments": 93,
+      "avg_score": 13.708222811671087,
+      "median_score": 10.0,
+      "total_violations": 1253,
+      "critical_violations": 566
+    },
+    {
+      "borough": "harbor heights",
+      "inspections": 463,
+      "unique_establishments": 108,
+      "avg_score": 13.667396061269146,
+      "median_score": 9.0,
+      "total_violations": 1520,
+      "critical_violations": 734
+    },
+    {
+      "borough": "S. Gate",
+      "inspections": 376,
+      "unique_establishments": 92,
+      "avg_score": 13.64769647696477,
+      "median_score": 10.0,
+      "total_violations": 1213,
+      "critical_violations": 560
+    },
+    {
+      "borough": "Harbor Hts",
+      "inspections": 436,
+      "unique_establishments": 94,
+      "avg_score": 13.540792540792541,
+      "median_score": 9.0,
+      "total_violations": 1368,
+      "critical_violations": 623
+    },
+    {
+      "borough": "Harbour Heights",
+      "inspections": 419,
+      "unique_establishments": 91,
+      "avg_score": 13.352657004830919,
+      "median_score": 10.0,
+      "total_violations": 1414,
+      "critical_violations": 649
+    },
+    {
+      "borough": NaN,
+      "inspections": 129,
+      "unique_establishments": 36,
+      "avg_score": 13.330708661417322,
+      "median_score": 11.0,
+      "total_violations": 441,
+      "critical_violations": 218
+    },
+    {
+      "borough": "OLD QUARTER",
+      "inspections": 311,
+      "unique_establishments": 75,
+      "avg_score": 13.22875816993464,
+      "median_score": 9.5,
+      "total_violations": 1036,
+      "critical_violations": 491
+    },
+    {
+      "borough": "northfield",
+      "inspections": 391,
+      "unique_establishments": 97,
+      "avg_score": 13.126943005181348,
+      "median_score": 11.0,
+      "total_violations": 1293,
+      "critical_violations": 630
+    },
+    {
+      "borough": "Old Quarter ",
+      "inspections": 409,
+      "unique_establishments": 91,
+      "avg_score": 13.06281407035176,
+      "median_score": 9.0,
+      "total_violations": 1308,
+      "critical_violations": 605
+    },
+    {
+      "borough": " Southgate",
+      "inspections": 405,
+      "unique_establishments": 101,
+      "avg_score": 12.680100755667507,
+      "median_score": 9.0,
+      "total_violations": 1312,
+      "critical_violations": 609
+    },
+    {
+      "borough": "Missing",
+      "inspections": 135,
+      "unique_establishments": 32,
+      "avg_score": 12.555555555555555,
+      "median_score": 10.0,
+      "total_violations": 457,
+      "critical_violations": 202
+    },
+    {
+      "borough": "old quarter",
+      "inspections": 342,
+      "unique_establishments": 84,
+      "avg_score": 12.340361445783133,
+      "median_score": 9.0,
+      "total_violations": 1037,
+      "critical_violations": 474
+    },
+    {
+      "borough": "Old-Quarter",
+      "inspections": 340,
+      "unique_establishments": 83,
+      "avg_score": 12.237237237237236,
+      "median_score": 9.0,
+      "total_violations": 1053,
+      "critical_violations": 525
+    },
+    {
+      "borough": "HarborHeights",
+      "inspections": 454,
+      "unique_establishments": 107,
+      "avg_score": 12.160997732426305,
+      "median_score": 9.0,
+      "total_violations": 1380,
+      "critical_violations": 659
+    },
+    {
+      "borough": "South Gate",
+      "inspections": 357,
+      "unique_establishments": 87,
+      "avg_score": 11.932203389830509,
+      "median_score": 9.0,
+      "total_violations": 1091,
+      "critical_violations": 496
+    },
+    {
+      "borough": "N'field",
+      "inspections": 422,
+      "unique_establishments": 106,
+      "avg_score": 11.858173076923077,
+      "median_score": 8.0,
+      "total_violations": 1274,
+      "critical_violations": 607
+    },
+    {
+      "borough": "W'brook",
+      "inspections": 311,
+      "unique_establishments": 74,
+      "avg_score": 11.675409836065574,
+      "median_score": 8.0,
+      "total_violations": 883,
+      "critical_violations": 434
+    }
+  ],
+  "top_10_high_risk_establishments": [
+    {
+      "est_id": 39893431,
+      "name": "Fair Pantry Eatery",
+      "borough": "Harbor Heights",
+      "cuisine": "Sushi/Raw Bar",
+      "inspection_count": 4,
+      "avg_score": 2516.25,
+      "max_score": 9999.0,
+      "total_violations": 18,
+      "critical_violations": 13
+    },
+    {
+      "est_id": 80114944,
+      "name": "Silver Griddle Cafe",
+      "borough": "Southgate",
+      "cuisine": "Seafood",
+      "inspection_count": 6,
+      "avg_score": 2513.0,
+      "max_score": 9999.0,
+      "total_violations": 28,
+      "critical_violations": 12
+    },
+    {
+      "est_id": 54295500,
+      "name": "Jade Table Grill",
+      "borough": "Westbrook",
+      "cuisine": "fried chicken",
+      "inspection_count": 4,
+      "avg_score": 2512.5,
+      "max_score": 9999.0,
+      "total_violations": 15,
+      "critical_violations": 5
+    },
+    {
+      "est_id": 55505405,
+      "name": "Gilded Harbor",
+      "borough": "Old Quarter",
+      "cuisine": "Coffee/Tea",
+      "inspection_count": 4,
+      "avg_score": 2510.0,
+      "max_score": 9999.0,
+      "total_violations": 12,
+      "critical_violations": 5
+    },
+    {
+      "est_id": 73915906,
+      "name": "RAPIDROAST",
+      "borough": "Southgate",
+      "cuisine": "Pizza",
+      "inspection_count": 4,
+      "avg_score": 2508.25,
+      "max_score": 9999.0,
+      "total_violations": 13,
+      "critical_violations": 2
+    },
+    {
+      "est_id": 35276319,
+      "name": "Hearth Ember Bistro",
+      "borough": "Old Quarter",
+      "cuisine": "Coffee/Tea",
+      "inspection_count": 5,
+      "avg_score": 2500.25,
+      "max_score": 9999.0,
+      "total_violations": 6,
+      "critical_violations": 4
+    },
+    {
+      "est_id": 56731246,
+      "name": " Red Key ",
+      "borough": "SOUTHGATE",
+      "cuisine": "Ice Cream/Dessert",
+      "inspection_count": 5,
+      "avg_score": 2010.6,
+      "max_score": 9999.0,
+      "total_violations": 14,
+      "critical_violations": 9
+    },
+    {
+      "est_id": 23281653,
+      "name": "PrimeGrill",
+      "borough": "Old Qtr",
+      "cuisine": " Fried Chicken ",
+      "inspection_count": 5,
+      "avg_score": 2009.8,
+      "max_score": 9999.0,
+      "total_violations": 16,
+      "critical_violations": 7
+    },
+    {
+      "est_id": 73813342,
+      "name": "Velvet Spoon Bistro",
+      "borough": "Northfield ",
+      "cuisine": "Latin-American",
+      "inspection_count": 5,
+      "avg_score": 2009.0,
+      "max_score": 9999.0,
+      "total_violations": 14,
+      "critical_violations": 8
+    },
+    {
+      "est_id": 86128209,
+      "name": "Spiced Compass Bistro",
+      "borough": "Northfield",
+      "cuisine": "Japanese",
+      "inspection_count": 5,
+      "avg_score": 2007.0,
+      "max_score": 9999.0,
+      "total_violations": 17,
+      "critical_violations": 10
+    }
+  ]
+}
